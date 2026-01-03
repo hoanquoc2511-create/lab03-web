@@ -1,0 +1,294 @@
+
+/* Reset và thiết lập cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f2e4f2 0%, #d562c6 100%);
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Container chính */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    overflow: hidden;
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #da67c3 0%, #e389ea 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.header h2 {
+    margin: 0;
+    font-size: 32px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.header img {
+    max-width: 80px;
+    margin-bottom: 15px;
+}
+
+/* Menu */
+.menu {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-bottom: 3px solid #e9ecef;
+}
+
+.menu p {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #333;
+    font-size: 16px;
+}
+
+.menu a {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 5px;
+    background-color: #c790c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    background-color: #e969ee;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Content */
+.content {
+    padding: 30px;
+}
+
+/* Result box */
+.result {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    border: 2px solid #e76bdc;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 20px 0;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.result.success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    border-color: #c790c7;
+}
+
+.result.error {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    border-color: #dc3545;
+}
+
+.result h3 {
+    color: #a42b9c;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.result.error h3 {
+    color: #721c24;
+}
+
+.result .value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #b050af;
+    padding: 15px;
+    background-color: rgba(255,255,255,0.7);
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #e542c5;
+}
+
+.btn {
+    padding: 12px 30px;
+    background-color: #c790c7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #721364;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Table (cho bảng cửu chương) */
+table {
+    border-collapse: collapse;
+    margin: 20px 0;
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+table td,
+table th {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background-color: #e177d6;
+    color: white;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Section */
+.section {
+    margin-bottom: 30px;
+    padding: 25px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border-left: 5px solid #4CAF50;
+}
+
+.lab-section {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #fff3cd;
+    border-radius: 8px;
+    border-left: 5px solid #ffc107;
+}
+
+.lab-section h3 {
+    color: #856404;
+    margin-bottom: 15px;
+}
+
+.lab-section a {
+    display: block;
+    padding: 12px 15px;
+    margin: 8px 0;
+    background-color: #e969ee;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.lab-section a:hover {
+    background-color: #e969ee;
+    padding-left: 25px;
+}
+
+/* Welcome section */
+.welcome {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.welcome h3 {
+    color: #4CAF50;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .header h2 {
+        font-size: 24px;
+    }
+    
+    .menu a {
+        display: block;
+        margin: 8px 0;
+    }
+    
+    table {
+        font-size: 14px;
+    }
+    
+    table td,
+    table th {
+        padding: 8px;
+    }
+}
